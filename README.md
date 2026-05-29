@@ -205,6 +205,6 @@ This project is licensed under the MIT License.
 
 <div align="center">
 
-**Built with care by [Your Name]**
+**Built with care by PRITAKANSHU ADAK **
 
 </div>
